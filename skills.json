@@ -1,0 +1,176 @@
+{
+  "name": "marketingskills",
+  "version": "1.4.0",
+  "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, and growth",
+  "repository": "https://github.com/coreyhaines31/marketingskills",
+  "author": "Corey Haines",
+  "license": "MIT",
+  "installDir": ".agents/skills",
+  "skills": [
+    {
+      "name": "ab-test-setup",
+      "path": "skills/ab-test-setup",
+      "description": "Plan, design, or implement A/B tests and experiments"
+    },
+    {
+      "name": "ad-creative",
+      "path": "skills/ad-creative",
+      "description": "Generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad sets"
+    },
+    {
+      "name": "ai-seo",
+      "path": "skills/ai-seo",
+      "description": "Optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers"
+    },
+    {
+      "name": "analytics-tracking",
+      "path": "skills/analytics-tracking",
+      "description": "Set up, improve, or audit analytics tracking and measurement"
+    },
+    {
+      "name": "churn-prevention",
+      "path": "skills/churn-prevention",
+      "description": "Reduce churn, build cancellation flows, set up save offers, recover failed payments"
+    },
+    {
+      "name": "cold-email",
+      "path": "skills/cold-email",
+      "description": "Write B2B cold emails and follow-up sequences that get replies"
+    },
+    {
+      "name": "competitor-alternatives",
+      "path": "skills/competitor-alternatives",
+      "description": "Create competitor comparison or alternative pages for SEO and sales enablement"
+    },
+    {
+      "name": "content-strategy",
+      "path": "skills/content-strategy",
+      "description": "Plan a content strategy, decide what content to create, or figure out what topics to cover"
+    },
+    {
+      "name": "copy-editing",
+      "path": "skills/copy-editing",
+      "description": "Edit, review, or improve existing marketing copy"
+    },
+    {
+      "name": "copywriting",
+      "path": "skills/copywriting",
+      "description": "Write, rewrite, or improve marketing copy for any page — homepage, landing pages, and more"
+    },
+    {
+      "name": "email-sequence",
+      "path": "skills/email-sequence",
+      "description": "Create or optimize email sequences, drip campaigns, automated email flows, or lifecycle emails"
+    },
+    {
+      "name": "form-cro",
+      "path": "skills/form-cro",
+      "description": "Optimize lead capture forms, contact forms, and other non-signup forms"
+    },
+    {
+      "name": "free-tool-strategy",
+      "path": "skills/free-tool-strategy",
+      "description": "Plan, evaluate, or build a free tool for marketing purposes — lead generation, SEO value"
+    },
+    {
+      "name": "launch-strategy",
+      "path": "skills/launch-strategy",
+      "description": "Plan a product launch, feature announcement, or release strategy"
+    },
+    {
+      "name": "lead-magnets",
+      "path": "skills/lead-magnets",
+      "description": "Create, plan, or optimize a lead magnet for email capture or lead generation"
+    },
+    {
+      "name": "marketing-ideas",
+      "path": "skills/marketing-ideas",
+      "description": "Generate marketing ideas, inspiration, or strategies for SaaS or software products"
+    },
+    {
+      "name": "marketing-psychology",
+      "path": "skills/marketing-psychology",
+      "description": "Apply psychological principles, mental models, or behavioral science to marketing"
+    },
+    {
+      "name": "onboarding-cro",
+      "path": "skills/onboarding-cro",
+      "description": "Optimize post-signup onboarding, user activation, first-run experience, or time-to-value"
+    },
+    {
+      "name": "page-cro",
+      "path": "skills/page-cro",
+      "description": "Optimize, improve, or increase conversions on any marketing page"
+    },
+    {
+      "name": "paid-ads",
+      "path": "skills/paid-ads",
+      "description": "Help with paid advertising campaigns on Google Ads, Meta, LinkedIn, Twitter/X, and more"
+    },
+    {
+      "name": "paywall-upgrade-cro",
+      "path": "skills/paywall-upgrade-cro",
+      "description": "Create or optimize in-app paywalls, upgrade screens, upsell modals, or feature gates"
+    },
+    {
+      "name": "popup-cro",
+      "path": "skills/popup-cro",
+      "description": "Create or optimize popups, modals, overlays, slide-ins, or banners for conversion"
+    },
+    {
+      "name": "pricing-strategy",
+      "path": "skills/pricing-strategy",
+      "description": "Help with pricing decisions, packaging, or monetization strategy"
+    },
+    {
+      "name": "product-marketing-context",
+      "path": "skills/product-marketing-context",
+      "description": "Create or update the product marketing context document used by all other skills"
+    },
+    {
+      "name": "programmatic-seo",
+      "path": "skills/programmatic-seo",
+      "description": "Create SEO-driven pages at scale using templates and data"
+    },
+    {
+      "name": "referral-program",
+      "path": "skills/referral-program",
+      "description": "Create, optimize, or analyze a referral program, affiliate program, or word-of-mouth strategy"
+    },
+    {
+      "name": "revops",
+      "path": "skills/revops",
+      "description": "Help with revenue operations, lead lifecycle management, or marketing-to-sales handoff"
+    },
+    {
+      "name": "sales-enablement",
+      "path": "skills/sales-enablement",
+      "description": "Create sales collateral, pitch decks, one-pagers, objection handling docs, or demo scripts"
+    },
+    {
+      "name": "schema-markup",
+      "path": "skills/schema-markup",
+      "description": "Add, fix, or optimize schema markup and structured data on a site"
+    },
+    {
+      "name": "seo-audit",
+      "path": "skills/seo-audit",
+      "description": "Audit, review, or diagnose SEO issues on a site"
+    },
+    {
+      "name": "signup-flow-cro",
+      "path": "skills/signup-flow-cro",
+      "description": "Optimize signup, registration, account creation, or trial activation flows"
+    },
+    {
+      "name": "site-architecture",
+      "path": "skills/site-architecture",
+      "description": "Plan, map, or restructure website page hierarchy, navigation, URL structure, or internal links"
+    },
+    {
+      "name": "social-content",
+      "path": "skills/social-content",
+      "description": "Create, schedule, or optimize social media content for LinkedIn, Twitter/X, Instagram, and more"
+    }
+  ]
+}
